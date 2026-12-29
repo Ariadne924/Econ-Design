@@ -1,0 +1,103 @@
+[
+  {
+    "hit": 1,
+    "quote": "本文将研发强度定义为当年研发支出与期初总资产之比。",
+    "status": "confirmed",
+    "value": {
+      "summary": "当年研发支出除以期初总资产",
+      "variable": "RD",
+      "role": "X",
+      "numerator": "当年研发支出",
+      "denominator": "期初总资产",
+      "label": "RD/beginning_assets"
+    }
+  },
+  {
+    "hit": 3,
+    "quote": "RD = RnD_t / Assets_t-1.",
+    "status": "confirmed",
+    "value": {
+      "summary": "研发支出 / 期初总资产",
+      "formula": "RD = RnD_t / Assets_t-1",
+      "variable": "RD"
+    }
+  },
+  {
+    "hit": 4,
+    "quote": "被解释变量为下一年度新增借款，用新增银行借款除以期初总资产衡量。",
+    "status": "confirmed",
+    "value": {
+      "summary": "下一年新增银行借款 / 期初总资产",
+      "role": "Y",
+      "stock_or_flow": "flow"
+    }
+  },
+  {
+    "hit": 6,
+    "quote": "本文提出的理论机制是创新投入通过缓解信息不对称影响信贷供给。",
+    "status": "confirmed",
+    "value": {
+      "summary": "创新投入可能通过缓解信息不对称影响信贷供给",
+      "channel": "信息不对称",
+      "evidence": "theory"
+    }
+  },
+  {
+    "hit": 7,
+    "quote": "样本期间为2012至2020年，数据来源为虚构的 DemoPanel 数据库。",
+    "status": "confirmed",
+    "value": {
+      "summary": "虚构 DemoPanel，2012–2020 年",
+      "provider": "DemoPanel",
+      "start": 2012,
+      "end": 2020
+    }
+  },
+  {
+    "hit": 8,
+    "quote": "控制变量包括企业规模、盈利能力、杠杆率和现金持有。",
+    "status": "confirmed",
+    "value": {
+      "summary": "企业规模、盈利能力、杠杆率、现金持有",
+      "variables": [
+        "企业规模",
+        "盈利能力",
+        "杠杆率",
+        "现金持有"
+      ]
+    }
+  },
+  {
+    "hit": 9,
+    "quote": "本文采用企业与年份固定效应回归，标准误按企业聚类。",
+    "status": "confirmed",
+    "value": {
+      "summary": "企业与年份固定效应，按企业聚类",
+      "fixed_effects": [
+        "企业",
+        "年份"
+      ],
+      "cluster": "企业"
+    }
+  },
+  {
+    "hit": 11,
+    "quote": "该回归只描述条件相关性，本文没有采用工具变量识别策略。",
+    "status": "confirmed",
+    "value": {
+      "summary": "仅讨论条件相关性，作者明确未使用工具变量",
+      "label": "association",
+      "instrumental_variables": false
+    }
+  },
+  {
+    "hit": 12,
+    "quote": "稳健性检验中，本文将研发强度的分母替换为营业收入。",
+    "status": "confirmed",
+    "value": {
+      "summary": "分母改用营业收入",
+      "label": "alternative_measure",
+      "denominator": "营业收入"
+    }
+  }
+]

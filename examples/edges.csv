@@ -1,0 +1,3 @@
+paper_id,title,year,cause,effect,edge_overlap,causal_inference_method,is_method_causal_inference
+demo-1,模拟研究 A,2020,R&D intensity,bank borrowing,5,association,0
+demo-2,模拟研究 B,2019,bank borrowing,R&D intensity,6,IV,1

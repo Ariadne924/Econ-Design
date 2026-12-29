@@ -1,0 +1,15 @@
+[
+  {
+    "hit": 1,
+    "quote": "本文将研发强度定义为当年研发支出与期初总资产之比。",
+    "status": "confirmed",
+    "value": {
+      "summary": "当年研发支出除以期初总资产",
+      "variable": "RD",
+      "role": "X",
+      "numerator": "当年研发支出",
+      "denominator": "期初总资产",
+      "label": "RD/beginning_assets"
+    }
+  }
+]

@@ -179,3 +179,28 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# Public code only. Store all research inputs and outputs outside this tree.
+.econ-design/
+*.db*
+*.sqlite*
+*.parquet
+*.pdf
+*.ris
+*.bib
+*.jsonl
+*.csv
+*.txt
+*.json
+!examples/*.csv
+!examples/*.json
+!examples/study.txt
+!requirements.txt
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+private/
+dist/

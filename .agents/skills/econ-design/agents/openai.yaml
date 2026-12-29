@@ -1,0 +1,4 @@
+interface:
+  display_name: "Econ Design"
+  short_description: "Trace empirical research designs to paper excerpts"
+  default_prompt: "Use $econ-design to compare how papers measure R&D intensity and identify borrowing effects, citing pages and gaps."
